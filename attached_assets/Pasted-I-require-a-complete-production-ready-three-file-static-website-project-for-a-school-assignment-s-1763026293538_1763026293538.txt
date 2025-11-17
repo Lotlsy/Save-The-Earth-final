@@ -1,0 +1,33 @@
+I require a complete, production-ready, three-file static website project for a school assignment, strictly optimized for **problem-free hosting on GitHub Pages**. The entire website must function without any server-side language, external APIs, or complex build processes.
+
+**Mandatory GitHub Pages Requirements (Crucial for Transfer):**
+1.  The primary landing page file **MUST** be named exactly **`index.html`** and placed in the root directory.
+2.  All internal resource links (CSS, JS) must use **relative paths** (e.g., `href="style.css"` and `src="script.js"`) to prevent broken links on GitHub Pages.
+
+---
+
+**1. index.html (HTML Structure & Content):**
+* **Topic:** **SDG 13: Climate Action**.
+* **Structure:** Create a structure with a header (including a class for CSS animation), four navigation tabs, and a dedicated feedback form section.
+* **The Four Tabs (Content Detail):**
+    * **Tab 1:** **The Crisis** - Include 3-4 key climate facts/statistics in a bulleted list.
+    * **Tab 2:** **The Targets** - Include 3 official SDG 13 targets in a numbered list.
+    * **Tab 3:** **Your Action** - Include 3 practical individual actions in a bulleted list.
+    * **Tab 4:** **Case Studies** - Include a brief paragraph or two about a successful country or corporate climate initiative (e.g., renewable energy adoption).
+* **Navigation List:** The four navigation buttons must be: **"The Crisis"**, **"The Targets"**, **"Your Action"**, and **"Case Studies"**.
+* **Feedback Form (Client-Side Only):** Include a form with input for "Name (Optional)" and a **required** `textarea` for "Your 2026 Pledge."
+
+---
+
+**2. style.css (CSS Design & Static Movement):**
+* **Design:** Use a modern, responsive layout with an environmental color palette (greens, deep blues, yellow/orange accents).
+* **Tab Display:** Implement the CSS rules to hide all content sections by default and show only the one with the `.active` class.
+* **Static Movement:** Add a specific **CSS transition** to the main header title (`.animated-title`) so that it **slightly scales up on hover** (e.g., `transform: scale(1.05);`).
+
+---
+
+**3. script.js (JavaScript Functionality):**
+* **Tab Switching:** Write the function that cycles the `.active` class among the four tab buttons and their corresponding content sections.
+* **Form Handling:** Write the form submission handler. It **must** include `event.preventDefault()`. It should then **display a clear success message** (e.g., "Pledge recorded successfully!") on the page in a dedicated status element, and finally **reset the form fields**. Do not include any `fetch` or server-related code.
+
+Generate the full code for **`index.html`**, **`style.css`**, and **`script.js`** now.
